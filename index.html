@@ -136,7 +136,7 @@
                             <img class="experience-icon" src="images/experience/wsuLogo.webp" alt="A picture of the Weber State University logo" width="225" height="237" loading="lazy" decoding="async">
                             <h3 class="experience-title">Bachelor of Science: Computer Science</h3>
                             <p class="experience-duration">12/2026</p>
-                            <p class="experience-description">Graduating with a second Bachelor of Science in Computer Science from Weber State University in December 2026. I currently have a 3.92 GPA.</p>
+                            <p class="experience-description">Graduated with a second Bachelor of Science in Computer Science from Weber State University with a 3.92 GPA.</p>
                         </div>
                         <div class="experience-item-container">
                             <img class="experience-icon" src="images/experience/unmLogo.webp" alt="A picture of the University of New Mexico logo" width="247" height="225" loading="lazy" decoding="async">
@@ -150,34 +150,63 @@
             <div class="projects card">
                 <h2 class="projects-title">Recent <span class="header-bold">projects</span></h2>
                 <div class="project">
-                    <h3 class="project-title">Recipe List</h3>
-                    <img class="project-img" src="images/projects/recipe-list-screenshot.webp" srcset="images/projects/recipe-list-screenshot-640.webp 640w, images/projects/recipe-list-screenshot.webp 1144w" sizes="(max-width: 39.999rem) calc(100vw - 4.3rem), (max-width: 47.999rem) calc(100vw - 6rem), 23rem" alt="An image of the recipe list application" width="1144" height="786" loading="lazy" decoding="async">
-                    <p class="project-description">A web app hosting many recipes and streamlining the process of shopping for their ingredients with a fully integrated grocery list application. Has many advanced features including automatic unit conversions and unification for all ingredients.</p>
+                    <h3 class="project-title">Multiplayer Game Engine &amp; Server (In Development)</h3>
+                    <img class="project-img" src="images/projects/mmo-screenshot.webp" srcset="images/projects/mmo-screenshot-640.webp 640w, images/projects/mmo-screenshot.webp 1200w" sizes="(max-width: 39.999rem) calc(100vw - 4.3rem), (max-width: 47.999rem) calc(100vw - 6rem), 23rem" alt="In-game screenshot of the 3D multiplayer game engine client" width="1200" height="749" loading="lazy" decoding="async">
+                    <p class="project-description">An in-progress 3D multiplayer game I'm architecting solo in Rust with the help of coding agents. Focuses on real-time networking and reliable backend state, using a custom 60 Hz QUIC server and PostgreSQL tested against crashes and up to 1,200 simulated concurrent players.</p>
                     <div class="project-technologies">
                         <figure class="project-technology-figure">
-                            <img class="project-technology-icon" src="images/technologies/solidIcon.webp" alt="SolidJS Icon" width="280" height="280" loading="lazy" decoding="async">
-                            <figcaption class="project-technology-caption">SolidStart</figcaption>
+                            <img class="project-technology-icon" src="images/technologies/rustIcon.webp" alt="Rust Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">Rust</figcaption>
                         </figure>
                         <figure class="project-technology-figure">
-                            <img class="project-technology-icon" src="images/technologies/postgresIcon.webp" alt="Postgres Icon" width="497" height="512" loading="lazy" decoding="async">
+                            <img class="project-technology-icon" src="images/technologies/postgresIcon.webp" alt="PostgreSQL Icon" width="497" height="512" loading="lazy" decoding="async">
                             <figcaption class="project-technology-caption">PostgreSQL</figcaption>
                         </figure>
                         <figure class="project-technology-figure">
-                            <img class="project-technology-icon" src="images/technologies/tailwindIcon.webp" alt="Tailwind CSS Icon" width="512" height="313" loading="lazy" decoding="async">
-                            <figcaption class="project-technology-caption">Tailwind CSS</figcaption>
+                            <img class="project-technology-icon" src="images/technologies/quicIcon.svg" alt="QUIC Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">QUIC</figcaption>
                         </figure>
                         <figure class="project-technology-figure">
-                            <img class="project-technology-icon" src="images/technologies/openai.webp" alt="OpenAI Icon" width="800" height="800" loading="lazy" decoding="async">
-                            <figcaption class="project-technology-caption">OpenAI API</figcaption>
+                            <img class="project-technology-icon" src="images/technologies/bevyIcon.svg" alt="Bevy Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">Bevy</figcaption>
                         </figure>
                         <figure class="project-technology-figure">
-                            <img class="project-technology-icon" src="images/technologies/aws-ec2.svg" alt="AWS EC2 Icon" width="800" height="800" loading="lazy" decoding="async">
-                            <figcaption class="project-technology-caption">AWS EC2</figcaption>
+                            <img class="project-technology-icon" src="images/technologies/awsIcon.webp" alt="AWS Icon" width="512" height="306" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">AWS</figcaption>
                         </figure>
                     </div>
                     <div class="project-links">
                         <span class="project-link project-link-disabled" aria-disabled="true">Closed Source</span>
-                        <a target="_blank" rel="noopener noreferrer" class="project-link" href="https://youtu.be/1QZ2FWT2ImQ">Video Demonstration</a>
+                    </div>
+                </div>
+                <div class="project">
+                    <h3 class="project-title">AI Agent Review Studio</h3>
+                    <img class="project-img" src="images/projects/agent-studio-screenshot.webp" srcset="images/projects/agent-studio-screenshot-640.webp 640w, images/projects/agent-studio-screenshot.webp 1200w" sizes="(max-width: 39.999rem) calc(100vw - 4.3rem), (max-width: 47.999rem) calc(100vw - 6rem), 23rem" alt="Screenshot of the AI Agent Review Studio web app displaying a 3D model review" width="1200" height="783" loading="lazy" decoding="async">
+                    <p class="project-description">A web app I built to review and approve work produced by coding agents on my game project. Agents submit screenshots, 3D models, and design decisions through an MCP server and wait for my feedback in a React and Three.js UI before moving forward.</p>
+                    <div class="project-technologies">
+                        <figure class="project-technology-figure">
+                            <img class="project-technology-icon" src="images/technologies/typescriptIcon.webp" alt="TypeScript Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">TypeScript</figcaption>
+                        </figure>
+                        <figure class="project-technology-figure">
+                            <img class="project-technology-icon" src="images/technologies/reactIcon.svg" alt="React Icon" width="512" height="456" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">React</figcaption>
+                        </figure>
+                        <figure class="project-technology-figure">
+                            <img class="project-technology-icon" src="images/technologies/threejsIcon.svg" alt="Three.js Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">Three.js</figcaption>
+                        </figure>
+                        <figure class="project-technology-figure">
+                            <img class="project-technology-icon" src="images/technologies/sqliteIcon.svg" alt="SQLite Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">SQLite</figcaption>
+                        </figure>
+                        <figure class="project-technology-figure">
+                            <img class="project-technology-icon" src="images/technologies/mcpIcon.svg" alt="MCP Icon" width="512" height="512" loading="lazy" decoding="async">
+                            <figcaption class="project-technology-caption">MCP</figcaption>
+                        </figure>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-link project-link-disabled" aria-disabled="true">Closed Source</span>
                     </div>
                 </div>
                 <div class="project">
