@@ -1,18 +1,23 @@
 document.addEventListener("DOMContentLoaded", () => {
     const buttons = document.querySelectorAll('[data-work-education-radio-button]');
+    const slider = document.getElementById('experience-slider');
+    const sections = slider.querySelectorAll('[data-section]');
+
     buttons.forEach(b => {
         b.addEventListener('click', () => {
+            const value = b.getAttribute('data-value');
             buttons.forEach(btn => {
-               btn.setAttribute('data-selected', 'false'); 
+                const isSelected = btn === b;
+                btn.setAttribute('data-selected', String(isSelected));
+                btn.setAttribute('aria-pressed', String(isSelected));
             });
-            b.setAttribute('data-selected', 'true');
-            const slider = document.getElementById('experience-slider');
-            if (b.getAttribute('data-value') == 'education') {
-                slider.setAttribute('data-showing', 'education');
-            } else {
-                slider.setAttribute('data-showing', 'work');
-            }
+            slider.setAttribute('data-showing', value);
+            sections.forEach(section => {
+                const isHidden = section.getAttribute('data-section') !== value;
+                section.setAttribute('aria-hidden', String(isHidden));
+                section.inert = isHidden;
+            });
         });
     });
-})
+});
 

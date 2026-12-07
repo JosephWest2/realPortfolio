@@ -211,8 +211,9 @@ p {
 .technologies-icon-grid {
     display: grid;
     width: fit-content;
+    max-width: 100%;
     margin: auto;
-    grid-template-columns: repeat(var(--technology-grid-columns), 1fr);
+    grid-template-columns: repeat(var(--technology-grid-columns), minmax(0, 1fr));
     gap: var(--technology-grid-gap);
     margin-bottom: 1rem;
 }
@@ -225,8 +226,12 @@ p {
     object-fit: contain;
 }
 .technology-figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     width: var(--technology-figure-size);
+    max-width: 100%;
     min-height: var(--technology-figure-size);
 }
 figcaption {
@@ -291,11 +296,15 @@ figcaption {
 .experience-title {
     grid-area: title;
     align-self: end;
+    font-size: 1rem;
+    font-weight: bold;
 }
 .experience-duration {
     color: var(--c3);
     grid-area: duration;
     align-self: start;
+    font-size: 1rem;
+    font-weight: bold;
 }
 .experience-description {
     grid-area: description;
@@ -329,7 +338,7 @@ figcaption {
 .project {
     display: grid;
     gap: var(--project-gap);
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     grid-template-areas:
         "title img"
         "description img"
@@ -358,7 +367,8 @@ figcaption {
     align-items: center;
     gap: 0.35rem;
     text-align: center;
-    width: 5rem;
+    flex: 0 1 5rem;
+    min-width: 0;
     min-height: unset;
 }
 .project-technology-icon {
@@ -405,13 +415,14 @@ figcaption {
 .project-link-disabled::after {
     position: absolute;
     content: '';
-    left: 0.25rem;
-    right: 0.25rem;
-    top: 50%;
-    height: 2px;
-    background-color: var(--c2);
-    transform: rotate(-15deg);
-    transform-origin: center;
+    inset: 0;
+    background: linear-gradient(
+        to top left,
+        transparent calc(50% - 1.25px),
+        var(--c2) calc(50% - 0.75px),
+        var(--c2) calc(50% + 0.75px),
+        transparent calc(50% + 1.25px)
+    );
     pointer-events: none;
 }
 
@@ -512,7 +523,7 @@ figcaption {
         --technology-grid-columns: 3;
         --technology-grid-gap: 1rem;
         --technology-icon-size: 3.5rem;
-        --technology-figure-size: 4.5rem;
+        --technology-figure-size: 5.25rem;
         --font-caption: 0.8rem;
         --experience-slider-gap: 1.5rem;
         --experience-icon-size: 3rem;

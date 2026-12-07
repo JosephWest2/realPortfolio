@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <!-- Connectors -->
-  <path d="M256 164 V246 M124 312 V246 H388 V316 M204 410 H314" fill="none" stroke="#94A3B8" stroke-width="16" stroke-linejoin="miter"/>
+  <path d="M256 138 V206 M124 270 V206 H388 V276 M202 380 H314" fill="none" stroke="#94A3B8" stroke-width="16" stroke-linejoin="miter"/>
   <!-- Top Service Box -->
-  <rect x="156" y="52" width="200" height="110" rx="7" fill="#EF8354" stroke="#D8DEE9" stroke-width="9.5"/>
+  <rect x="156" y="30" width="200" height="106" rx="7" fill="#EF8354" stroke="#D8DEE9" stroke-width="9.5"/>
   <!-- Bottom Left Component -->
-  <rect x="44" y="312" width="160" height="146" rx="7" fill="#4F5D75" stroke="#CBD5E1" stroke-width="9.5"/>
-  <line x1="78" y1="366" x2="170" y2="366" stroke="#E2E8F0" stroke-width="14"/>
-  <line x1="78" y1="406" x2="144" y2="406" stroke="#A8B5C8" stroke-width="14"/>
+  <rect x="46" y="270" width="156" height="206" rx="7" fill="#4F5D75" stroke="#CBD5E1" stroke-width="9.5"/>
+  <line x1="80" y1="332" x2="168" y2="332" stroke="#E2E8F0" stroke-width="14"/>
+  <line x1="80" y1="374" x2="146" y2="374" stroke="#A8B5C8" stroke-width="14"/>
+  <line x1="80" y1="416" x2="158" y2="416" stroke="#A8B5C8" stroke-width="14"/>
   <!-- Bottom Right DB -->
-  <path d="M314 340 V432 C314 450 347 464 388 464 C429 464 462 450 462 432 V340 Z" fill="#1E40AF" stroke="#CBD5E1" stroke-width="9.5"/>
-  <ellipse cx="388" cy="340" rx="74" ry="26" fill="#38BDF8" stroke="#CBD5E1" stroke-width="9.5"/>
+  <path d="M314 298 V446 C314 464 347 478 388 478 C429 478 462 464 462 446 V298 Z" fill="#1E40AF" stroke="#CBD5E1" stroke-width="9.5"/>
+  <path d="M314 374 C314 392 347 404 388 404 C429 404 462 392 462 374" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="8"/>
+  <ellipse cx="388" cy="298" rx="74" ry="26" fill="#38BDF8" stroke="#CBD5E1" stroke-width="9.5"/>
 </svg>
